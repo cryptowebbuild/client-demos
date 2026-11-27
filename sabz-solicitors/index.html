@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>SABZ Solicitors LLP | Manchester & London</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --accent: #0f2942;
+      --accent2: #2563eb;
+      --bg: #f9fafb;
+      --text: #0f172a;
+      --muted: #475569;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body { font-family: 'Inter', system-ui, sans-serif; background: var(--bg); color: var(--text); line-height: 1.6; }
+    a { color: inherit; text-decoration: none; }
+    .container { max-width: 1120px; margin: 0 auto; padding: 0 24px; }
+    header { background: #fff; border-bottom: 1px solid #e2e8f0; position: sticky; top: 0; z-index: 20; }
+    .nav { display: flex; align-items: center; justify-content: space-between; height: 74px; }
+    .logo { font-weight: 700; font-size: 1.15rem; color: var(--accent); letter-spacing: -0.02em; }
+    .nav-right { display: flex; align-items: center; gap: 20px; }
+    .phone-link { font-weight: 600; font-size: 0.95rem; color: var(--muted); }
+    .btn { display: inline-block; background: var(--accent); color: #fff; padding: 12px 22px; border-radius: 8px; font-weight: 600; font-size: 0.95rem; transition: opacity .2s, transform .15s; border: none; cursor: pointer; }
+    .btn:hover { opacity: .92; transform: translateY(-1px); }
+    .btn-accent { background: var(--accent2); }
+    .hero { padding: 84px 0 72px; background: linear-gradient(180deg, #ffffff 0%, var(--bg) 100%); }
+    .badge { display: inline-block; padding: 6px 14px; border-radius: 999px; background: rgba(15,23,42,0.06); color: var(--accent); font-weight: 600; font-size: 0.85rem; margin-bottom: 18px; }
+    h1 { font-family: 'Playfair Display', Georgia, serif; font-size: clamp(2.1rem, 4vw, 3.25rem); line-height: 1.15; color: var(--accent); max-width: 780px; margin-bottom: 20px; }
+    .sub { font-size: 1.125rem; color: var(--muted); max-width: 650px; margin-bottom: 32px; }
+    .hero-actions { display: flex; flex-wrap: wrap; gap: 14px; align-items: center; }
+    .btn-outline { background: #fff; color: var(--accent); border: 1.5px solid #cbd5e1; }
+    .trust-bar { display: grid; grid-template-columns: repeat(auto-fit, minmax(180px, 1fr)); gap: 16px; margin-top: 48px; padding-top: 32px; border-top: 1px solid #e2e8f0; }
+    .trust-item strong { display: block; color: var(--accent); font-size: 1.05rem; }
+    .trust-item span { font-size: 0.9rem; color: var(--muted); }
+    section { padding: 72px 0; }
+    .sec-title { font-family: 'Playfair Display', Georgia, serif; font-size: 2rem; color: var(--accent); margin-bottom: 10px; }
+    .sec-sub { color: var(--muted); margin-bottom: 40px; max-width: 600px; }
+    .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 22px; }
+    .card { background: #fff; border: 1px solid #e2e8f0; border-radius: 12px; padding: 28px; transition: box-shadow .2s; }
+    .card:hover { box-shadow: 0 10px 30px rgba(15,23,42,0.06); }
+    .card h3 { color: var(--accent); margin-bottom: 10px; font-size: 1.12rem; }
+    .card p { color: var(--muted); font-size: 0.95rem; }
+    .contact-wrap { background: #fff; border: 1px solid #e2e8f0; border-radius: 16px; padding: 40px; display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 36px; align-items: start; }
+    form { display: grid; gap: 14px; }
+    input, textarea { width: 100%; padding: 12px 14px; border: 1px solid #cbd5e1; border-radius: 8px; font-family: inherit; font-size: 0.95rem; }
+    input:focus, textarea:focus { outline: 2px solid var(--accent2); border-color: transparent; }
+    footer { text-align: center; padding: 36px 24px; color: var(--muted); font-size: 0.88rem; border-top: 1px solid #e2e8f0; background: #fff; }
+    .toast { display: none; margin-top: 12px; padding: 12px 16px; border-radius: 8px; background: #ecfdf5; color: #065f46; font-weight: 500; font-size: 0.92rem; }
+    @media (max-width: 640px) { .phone-link { display: none; } .contact-wrap { padding: 24px; } }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="container nav">
+      <div class="logo">SABZ Solicitors LLP</div>
+      <div class="nav-right">
+        <a class="phone-link" href="tel:01612254660">0161 225 4660</a>
+        <a class="btn btn-accent" href="#contact">Request a Free Case Assessment</a>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="container">
+        <div class="badge">Trusted Legal Representation Across the UK</div>
+        <h1>Accessible, Results-Driven Legal Advice When It Matters Most.</h1>
+        <p class="sub">SRA-regulated solicitors delivering practical, clear-fee guidance across immigration, family law, conveyancing, and commercial matters.</p>
+        <div class="hero-actions">
+          <a class="btn btn-accent" href="#contact">Request a Free Case Assessment</a>
+          <a class="btn btn-outline" href="#services">Explore Services</a>
+        </div>
+        <div class="trust-bar">
+          <div class="trust-item"><strong>Local & Independent</strong><span>Serving Manchester & London</span></div>
+          <div class="trust-item"><strong>Fast Response</strong><span>Same-day enquiry callback</span></div>
+          <div class="trust-item"><strong>Transparent Fees</strong><span>Clear upfront guidance</span></div>
+        </div>
+      </div>
+    </section>
+
+    <section id="services">
+      <div class="container">
+        <h2 class="sec-title">Core Services</h2>
+        <p class="sec-sub">Tailored Solicitors support designed around speed, clarity, and client care.</p>
+        <div class="grid">
+          <div class="card"><h3>Residential & Commercial Property</h3><p>Fast, transparent conveyancing for buyers, sellers, and landlords.</p></div>
+          <div class="card"><h3>Immigration & Asylum</h3><p>Personal and business immigration cases handled with precision.</p></div>
+          <div class="card"><h3>Family Law</h3><p>Sensitive, practical support for family agreements and proceedings.</p></div>
+          <div class="card"><h3>Commercial Litigation</h3><p>Protecting your business interests with decisive legal strategy.</p></div>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact">
+      <div class="container">
+        <div class="contact-wrap">
+          <div>
+            <h2 class="sec-title">Get in Touch</h2>
+            <p class="sec-sub" style="margin-bottom:20px;">Send a quick enquiry and our team in Manchester & London will respond promptly.</p>
+            <p style="margin-bottom:8px;"><strong>Phone:</strong> <a href="tel:01612254660">0161 225 4660</a></p>
+            <p style="margin-bottom:8px;"><strong>Email:</strong> <a href="mailto:info@sabzsolicitors.co.uk">info@sabzsolicitors.co.uk</a></p>
+            <p><strong>Location:</strong> Manchester & London</p>
+          </div>
+          <form onsubmit="event.preventDefault(); document.getElementById('toast').style.display='block'; this.reset();">
+            <input type="text" placeholder="Your Full Name" required />
+            <input type="tel" placeholder="Phone Number" required />
+            <input type="email" placeholder="Email Address" required />
+            <textarea rows="3" placeholder="How can we help you today?" required></textarea>
+            <button type="submit" class="btn btn-accent">Request a Free Case Assessment</button>
+            <div id="toast" class="toast">Preview submitted — in the live build, this routes straight to info@sabzsolicitors.co.uk.</div>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    &copy; 2026 SABZ Solicitors LLP &bull; Manchester & London &bull; Concept Redesign Preview
+  </footer>
+</body>
+</html>
