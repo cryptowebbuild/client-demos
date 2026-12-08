@@ -1,0 +1,370 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>MB Heating &amp; Plumbing Ltd | 24/7 Emergency Plumber Nottinghamshire &amp; Derbyshire</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --navy: #0f172a;
+      --slate: #334155;
+      --muted: #64748b;
+      --bg: #f8fafc;
+      --white: #ffffff;
+      --accent: #ea580c;
+      --accent-dark: #c2410c;
+      --blue: #0284c7;
+      --border: #e2e8f0;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+      color: var(--navy);
+      background: var(--bg);
+      line-height: 1.6;
+    }
+    a { color: inherit; text-decoration: none; }
+    .topbar {
+      background: var(--navy);
+      color: var(--white);
+      font-size: 0.85rem;
+      padding: 8px 20px;
+      text-align: center;
+    }
+    .topbar span { color: #fb923c; font-weight: 600; }
+    header {
+      background: var(--white);
+      border-bottom: 1px solid var(--border);
+      position: sticky;
+      top: 0;
+      z-index: 50;
+    }
+    .nav {
+      max-width: 1140px;
+      margin: 0 auto;
+      padding: 14px 20px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+    }
+    .brand {
+      font-weight: 800;
+      font-size: 1.15rem;
+      letter-spacing: -0.02em;
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+    .brand-badge {
+      width: 34px;
+      height: 34px;
+      border-radius: 8px;
+      background: var(--accent);
+      color: var(--white);
+      display: grid;
+      place-items: center;
+      font-weight: 800;
+      font-size: 0.95rem;
+    }
+    .nav-cta {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+    }
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      padding: 11px 18px;
+      border-radius: 8px;
+      font-weight: 600;
+      font-size: 0.92rem;
+      cursor: pointer;
+      border: none;
+      transition: background 0.15s ease, transform 0.15s ease;
+    }
+    .btn-primary { background: var(--accent); color: var(--white); }
+    .btn-primary:hover { background: var(--accent-dark); transform: translateY(-1px); }
+    .btn-outline { background: var(--white); color: var(--navy); border: 1px solid var(--border); }
+    .btn-outline:hover { background: #f1f5f9; }
+    .hero {
+      background: linear-gradient(135deg, #0f172a 0%, #1e293b 100%);
+      color: var(--white);
+      padding: 64px 20px;
+    }
+    .hero-inner {
+      max-width: 1140px;
+      margin: 0 auto;
+      display: grid;
+      grid-template-columns: 1.15fr 0.85fr;
+      gap: 40px;
+      align-items: center;
+    }
+    .pill {
+      display: inline-block;
+      background: rgba(234, 88, 12, 0.18);
+      color: #fdba74;
+      border: 1px solid rgba(251, 146, 60, 0.35);
+      padding: 5px 12px;
+      border-radius: 999px;
+      font-size: 0.82rem;
+      font-weight: 600;
+      margin-bottom: 16px;
+    }
+    h1 {
+      font-size: clamp(2rem, 4vw, 3rem);
+      line-height: 1.12;
+      font-weight: 800;
+      letter-spacing: -0.03em;
+      margin-bottom: 16px;
+    }
+    .hero p {
+      color: #cbd5e1;
+      font-size: 1.05rem;
+      margin-bottom: 26px;
+      max-width: 560px;
+    }
+    .hero-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+      margin-bottom: 28px;
+    }
+    .trust-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 20px;
+      font-size: 0.88rem;
+      color: #94a3b8;
+    }
+    .trust-row strong { color: var(--white); }
+    .quote-card {
+      background: var(--white);
+      color: var(--navy);
+      border-radius: 14px;
+      padding: 26px;
+      box-shadow: 0 20px 40px rgba(2, 6, 23, 0.35);
+    }
+    .quote-card h2 {
+      font-size: 1.25rem;
+      font-weight: 700;
+      margin-bottom: 6px;
+    }
+    .quote-card p {
+      color: var(--muted);
+      font-size: 0.9rem;
+      margin-bottom: 18px;
+    }
+    .form-group { margin-bottom: 12px; }
+    .form-group label {
+      display: block;
+      font-size: 0.82rem;
+      font-weight: 600;
+      margin-bottom: 4px;
+      color: var(--slate);
+    }
+    .form-group input, .form-group select {
+      width: 100%;
+      padding: 10px 12px;
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      font-family: inherit;
+      font-size: 0.92rem;
+    }
+    .section {
+      max-width: 1140px;
+      margin: 0 auto;
+      padding: 64px 20px;
+    }
+    .section-head {
+      text-align: center;
+      max-width: 640px;
+      margin: 0 auto 40px;
+    }
+    .section-head h2 {
+      font-size: 2rem;
+      font-weight: 800;
+      letter-spacing: -0.02em;
+      margin-bottom: 10px;
+    }
+    .section-head p { color: var(--muted); }
+    .grid-3 {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 20px;
+    }
+    .card {
+      background: var(--white);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 24px;
+    }
+    .card h3 {
+      font-size: 1.1rem;
+      font-weight: 700;
+      margin-bottom: 8px;
+    }
+    .card p { color: var(--muted); font-size: 0.93rem; }
+    .areas {
+      background: var(--white);
+      border-top: 1px solid var(--border);
+      border-bottom: 1px solid var(--border);
+    }
+    .area-tags {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 10px;
+    }
+    .area-tag {
+      background: var(--bg);
+      border: 1px solid var(--border);
+      padding: 8px 14px;
+      border-radius: 999px;
+      font-size: 0.88rem;
+      font-weight: 600;
+      color: var(--slate);
+    }
+    footer {
+      background: var(--navy);
+      color: #94a3b8;
+      text-align: center;
+      padding: 28px 20px;
+      font-size: 0.88rem;
+    }
+    footer strong { color: var(--white); }
+    @media (max-width: 860px) {
+      .hero-inner, .grid-3 { grid-template-columns: 1fr; }
+      .hero { padding: 44px 20px; }
+    }
+  </style>
+</head>
+<body>
+  <div class="topbar">
+    24/7 Emergency Call-Outs Across Nottinghamshire &amp; Derbyshire — <span>Call 07398 935111</span>
+  </div>
+
+  <header>
+    <div class="nav">
+      <div class="brand">
+        <div class="brand-badge">MB</div>
+        <span>MB Heating &amp; Plumbing Ltd</span>
+      </div>
+      <div class="nav-cta">
+        <a href="tel:07398935111" class="btn btn-outline">07398 935111</a>
+        <a href="#quote" class="btn btn-primary">Free Quote</a>
+      </div>
+    </div>
+  </header>
+
+  <section class="hero">
+    <div class="hero-inner">
+      <div>
+        <div class="pill">Fast Local Response • Nottinghamshire &amp; Derbyshire</div>
+        <h1>24/7 Emergency Plumbing &amp; Boiler Repairs You Can Rely On</h1>
+        <p>
+          Burst pipes, boiler breakdowns, blocked drains, or full central heating installations — MB Heating &amp; Plumbing Ltd delivers fast, honest, and tidy workmanship across Nottingham &amp; Derby.
+        </p>
+        <div class="hero-actions">
+          <a href="tel:07398935111" class="btn btn-primary">Call Now: 07398 935111</a>
+          <a href="#services" class="btn btn-outline" style="background:transparent;color:#fff;border-color:#475569;">View Services</a>
+        </div>
+        <div class="trust-row">
+          <div><strong>24/7</strong> Emergency Cover</div>
+          <div><strong>No Hidden</strong> Call-Out Fees</div>
+          <div><strong>Local</strong> Trusted Engineers</div>
+        </div>
+      </div>
+
+      <div class="quote-card" id="quote">
+        <h2>Request a Fast Callback</h2>
+        <p>Tell us what you need and we'll call you back promptly.</p>
+        <form onsubmit="event.preventDefault(); alert('Demo form submitted! On the live site, this sends directly to hello@mbheatingandplumbing.co.uk.');">
+          <div class="form-group">
+            <label for="name">Your Name</label>
+            <input id="name" type="text" placeholder="e.g. John Smith" required />
+          </div>
+          <div class="form-group">
+            <label for="phone">Phone Number</label>
+            <input id="phone" type="tel" placeholder="e.g. 07700 900123" required />
+          </div>
+          <div class="form-group">
+            <label for="service">Service Needed</label>
+            <select id="service">
+              <option>Emergency Plumbing / Leak</option>
+              <option>Boiler Repair or Servicing</option>
+              <option>Drain Unblocking</option>
+              <option>Central Heating / Radiators</option>
+              <option>General Plumbing</option>
+            </select>
+          </div>
+          <button type="submit" class="btn btn-primary" style="width:100%;margin-top:6px;">Get Free Quote</button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="services">
+    <div class="section-head">
+      <h2>Complete Plumbing &amp; Heating Services</h2>
+      <p>From urgent 2am leaks to planned boiler upgrades, handled cleanly and professionally.</p>
+    </div>
+    <div class="grid-3">
+      <div class="card">
+        <h3>24/7 Emergency Plumbing</h3>
+        <p>Rapid response for burst pipes, leaking taps, overflowing toilets, and sudden water damage.</p>
+      </div>
+      <div class="card">
+        <h3>Boiler Repairs &amp; Servicing</h3>
+        <p>Diagnostics, fault-finding, annual servicing, and reliable heating repairs to keep your home warm.</p>
+      </div>
+      <div class="card">
+        <h3>Drain Unblocking</h3>
+        <p>Fast clearing for blocked sinks, showers, toilets, and external drains with minimal disruption.</p>
+      </div>
+      <div class="card">
+        <h3>Central Heating &amp; Radiators</h3>
+        <p>Radiator replacements, power flushing, thermostat upgrades, and balancing cold spots.</p>
+      </div>
+      <div class="card">
+        <h3>Bathroom &amp; Kitchen Plumbing</h3>
+        <p>Tap installations, pipework alterations, appliance connections, and leak-free fittings.</p>
+      </div>
+      <div class="card">
+        <h3>Landlord &amp; Homeowner Care</h3>
+        <p>Dependable ongoing maintenance and clear, upfront pricing with no surprise extras.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="areas">
+    <div class="section">
+      <div class="section-head">
+        <h2>Serving Nottinghamshire &amp; Derbyshire</h2>
+        <p>Local engineers covering surrounding towns and villages.</p>
+      </div>
+      <div class="area-tags">
+        <span class="area-tag">Nottingham</span>
+        <span class="area-tag">Derby</span>
+        <span class="area-tag">Beeston</span>
+        <span class="area-tag">Long Eaton</span>
+        <span class="area-tag">Ilkeston</span>
+        <span class="area-tag">West Bridgford</span>
+        <span class="area-tag">Mansfield</span>
+        <span class="area-tag">Arnold</span>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <strong>MB Heating &amp; Plumbing Ltd</strong> • Nottinghamshire &amp; Derbyshire •
+    Tel: <a href="tel:07398935111" style="color:#fb923c;">07398 935111</a> •
+    Email: <a href="mailto:hello@mbheatingandplumbing.co.uk" style="color:#fb923c;">hello@mbheatingandplumbing.co.uk</a>
+  </footer>
+</body>
+</html>
